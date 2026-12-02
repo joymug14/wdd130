@@ -87,10 +87,11 @@ nav a {
     color: white;
     text-align: center;
     padding: 10px;
-    font-size: 10px;
+    font-size: 0.8rem;
     display: flex;
     align-items: center;
     gap: 10px;
+    justify-content: center;
 }
 
 .hero article img {
@@ -231,6 +232,84 @@ section p {
     margin-top: 0.5rem;
     font-size: 0.9rem;
     font-weight: bold;
+}
+
+.newsletter {
+    background-color: white;
+    padding: 0.5rem 1rem;
+    margin: 0 auto;
+    max-width: 700px;
+}
+
+.newsletter h2 {
+    text-align: center;
+    background: none;
+    background-color: transparent;
+    padding: 5px;
+    margin: 5px 0;
+    font-size: 1.4rem;
+}
+
+.newsletter form {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 0.8rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.cta {
+    background-color: white;
+    text-align: center;
+    padding: 0.5rem;
+    margin: 0 auto;
+}
+
+.cta h2 {
+    background: none;
+    margin: 5px 0;
+    padding: 5px;
+    font-size: 1.3rem;
+}
+
+.cta p {
+    margin: 0.3rem 0;
+    font-size: 0.8rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.grid-item img {
+    width: 100%;
+    height: auto;
+}
+
+.home-grid h3,
+.grid-item h3 {
+    font-size: 1.1rem;
+    margin: 0.5rem 0 0.3rem 0;
+}
+
+.home-grid p,
+.grid-item p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    margin: 0;
 }
 
 footer {
